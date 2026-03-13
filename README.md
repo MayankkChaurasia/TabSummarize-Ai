@@ -1,5 +1,4 @@
-<div align="center">
-  <img src="tab-summ-ai/icons/icon128.png" alt="TabSumm AI Logo" width="128" />
+<div 
   <h1>✨ TabSumm AI ✨</h1>
   <p><strong>A Next-Generation Webpage Summarizer for Chrome</strong></p>
   
@@ -44,7 +43,7 @@ Get **TabSumm AI** running on your local machine in under a minute:
 
 1. **Clone this repository:**
    ```bash
-   git clone https://github.com/yourusername/TabSumm-AI.git
+   git clone https://github.com/MayankkChaurasia/TabSumm-AI.git
    ```
 2. **Open Extensions in Chrome:**
    Launch Chrome and navigate directly to `chrome://extensions/`.
